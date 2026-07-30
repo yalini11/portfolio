@@ -187,7 +187,7 @@ export default function Hero() {
           {/* CTAs */}
           <div className="hero-buttons">
             <a
-              href="assets/resume.pdf"
+              href="/resume.pdf"
               download
               className="btn btn-hero-primary magnetic-btn"
               onClick={() => playSound('click')}
